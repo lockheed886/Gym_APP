@@ -1,0 +1,118 @@
+═══════════════════════════════════════════════════════════
+    GYM MANAGEMENT APP - CHANGELOG
+═══════════════════════════════════════════════════════════
+
+Version 1.0.0 - October 15, 2025
+─────────────────────────────────────────────────────────
+
+✨ NEW FEATURES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📸 PICTURE UPLOAD FEATURE (LATEST UPDATE)
+  • Added member photo/picture upload functionality
+  • Upload images when adding or editing members
+  • Live preview of selected image before saving
+  • Images stored locally in AppData/gym-management/images/
+  • Supports JPG, PNG, and other image formats
+  • Maximum file size: 5MB
+  • Pictures automatically resize to fit profile display
+  • Member avatars show uploaded pictures in:
+    - Dashboard member cards
+    - Members list view
+    - Member details
+
+🎯 COMPLETE MEMBER MANAGEMENT
+  • Add, Edit, Delete members with full details
+  • Registration number (unique identifier)
+  • Name, Phone, ID Card information
+  • Joining and Ending dates
+  • Payment status (Paid/Pending/Partial)
+  • Total months of membership
+  • Lifetime access option
+  • Member picture/photo
+
+📊 DASHBOARD & STATISTICS
+  • Real-time member statistics
+  • Total members count
+  • Active members (not expired)
+  • Expired members tracking
+  • Lifetime members count
+  • Recent members quick view
+
+🔍 SEARCH & FILTER
+  • Search by name, phone, or registration number
+  • Filter by status: All/Active/Expired/Lifetime
+  • Real-time search results
+
+✅ ATTENDANCE TRACKING
+  • Mark daily attendance for members
+  • View attendance history
+  • Date-based attendance records
+
+🗑️ DELETE CONFIRMATION
+  • Enhanced delete confirmation dialog
+  • Native Windows dialog with warning
+  • Shows member name and consequences
+  • Prevents accidental deletions
+
+💾 LOCAL DATA STORAGE
+  • SQLite database (no internet required)
+  • Automatic database creation
+  • Data stored in: %AppData%\gym-management
+  • Pictures stored in: %AppData%\gym-management\images
+  • Portable and secure
+
+─────────────────────────────────────────────────────────
+
+📦 INSTALLATION & UPDATES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TO INSTALL/UPDATE:
+  1. Close the Gym Management app if it's running
+  2. Run "Quick Install.bat" 
+  3. The installer will:
+     - Copy the new version
+     - Update desktop shortcut
+     - Launch the updated app
+
+OR MANUAL INSTALL:
+  1. Copy "Gym Management.exe" to your desired location
+  2. Double-click to run
+  3. Your existing data will be preserved
+
+⚠️ IMPORTANT: 
+  • Your member data and pictures are safe during updates
+  • All data is stored in AppData, not in the app folder
+  • Existing pictures will continue to work after update
+
+─────────────────────────────────────────────────────────
+
+🆕 WHAT'S NEW IN THIS UPDATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Picture Upload Feature
+   - Now you can add member photos!
+   - Select image from your computer
+   - Preview before saving
+   - Photos display in member cards and lists
+
+✅ Improved UI
+   - Picture preview in add/edit form
+   - Member avatars in dashboard
+   - Professional photo display
+
+─────────────────────────────────────────────────────────
+
+💡 SUPPORT & HELP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For detailed instructions, see:
+  • README.txt - Overview and features
+  • INSTALL.txt - Installation guide
+  • TROUBLESHOOTING.txt - Common issues
+
+App Size: ~3.9 MB
+Platform: Windows 10/11 (64-bit)
+No dependencies required - just run!
+
+═══════════════════════════════════════════════════════════

@@ -1,0 +1,173 @@
+════════════════════════════════════════════════════════════════
+              HOW TO UPDATE YOUR GYM MANAGEMENT APP
+                    (Keep Your Data Safe!)
+════════════════════════════════════════════════════════════════
+
+✅ GOOD NEWS: Your data is 100% safe during updates!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+All your member information, pictures, and attendance records
+are stored separately from the app, so updating is safe and easy.
+
+════════════════════════════════════════════════════════════════
+
+METHOD 1: AUTOMATIC UPDATE (EASIEST!) ⭐
+────────────────────────────────────────────────────────────────
+
+Step 1: Close the running app
+   • Click the X button to close Gym Management app
+   • Make sure it's completely closed
+
+Step 2: Run the Quick Installer
+   • Double-click "Quick Install.bat"
+   • Press any key when prompted
+   • Wait for the update to complete
+
+Step 3: Done!
+   • App will start automatically with new features
+   • All your data is still there
+   • Pictures are preserved
+
+That's it! ✓
+
+════════════════════════════════════════════════════════════════
+
+METHOD 2: MANUAL UPDATE
+────────────────────────────────────────────────────────────────
+
+Step 1: Close the app
+   • Make sure Gym Management is not running
+
+Step 2: Find your current installation
+   • Usually at: C:\Users\[YourName]\Documents\GymManagement\
+
+Step 3: Replace the EXE file
+   • Copy the new "Gym Management.exe"
+   • Paste it to replace the old one
+   • Click "Replace" when Windows asks
+
+Step 4: Run the app
+   • Double-click the new exe
+   • Your data will load automatically
+
+════════════════════════════════════════════════════════════════
+
+WHAT'S NEW IN THIS UPDATE? 🎉
+────────────────────────────────────────────────────────────────
+
+📸 MEMBER PICTURES FEATURE!
+   ✓ Upload photos when adding/editing members
+   ✓ Preview images before saving
+   ✓ Pictures show in member cards
+   ✓ Pictures show in member list
+   ✓ Supports JPG, PNG, and other formats
+   ✓ Maximum 5MB per image
+   ✓ Stored safely in your data folder
+
+════════════════════════════════════════════════════════════════
+
+HOW TO USE THE NEW PICTURE FEATURE
+────────────────────────────────────────────────────────────────
+
+1. Click "Add Member" or edit existing member
+2. Scroll down to "Member Picture" field
+3. Click "Choose File" button
+4. Select an image from your computer
+5. You'll see a preview of the selected image
+6. Click "Save Member"
+
+The picture is now saved and will appear:
+   • In the Dashboard member cards
+   • In the Members list view
+   • When editing the member
+
+════════════════════════════════════════════════════════════════
+
+FREQUENTLY ASKED QUESTIONS
+────────────────────────────────────────────────────────────────
+
+Q: Will I lose my data when I update?
+A: No! Your data is stored separately in AppData folder.
+   It's completely safe during updates.
+
+Q: What about my existing member pictures?
+A: If you already had pictures, they will continue to work.
+   This update adds the ability to upload NEW pictures.
+
+Q: Where are pictures stored?
+A: In: %APPDATA%\gym-management\images\
+   They're safe and backed up with your data.
+
+Q: What if the update doesn't work?
+A: Keep a copy of the old exe file before updating.
+   If needed, you can go back to the old version.
+   Your data works with both versions.
+
+Q: Do I need to reinstall everything?
+A: No! Just replace the EXE file. That's all!
+
+Q: Can I update while the app is running?
+A: No, you must close the app first.
+   Windows won't let you replace a running program.
+
+Q: Will my desktop shortcut still work?
+A: Yes! The shortcut points to the same location.
+   After update, the shortcut works as before.
+
+════════════════════════════════════════════════════════════════
+
+BACKUP BEFORE UPDATING (OPTIONAL BUT RECOMMENDED)
+────────────────────────────────────────────────────────────────
+
+Although your data is safe, it's always good to backup:
+
+1. Press Windows + R
+2. Type: %APPDATA%\gym-management
+3. Press Enter
+4. Copy the entire folder to a safe place (Desktop, USB, etc.)
+
+Now you have a backup! If anything goes wrong, you can
+restore this folder.
+
+════════════════════════════════════════════════════════════════
+
+AFTER UPDATING
+────────────────────────────────────────────────────────────────
+
+✓ Test the new picture upload feature
+✓ Check that existing members still show correctly
+✓ Verify your data is intact
+✓ Try the new picture preview when editing members
+
+If you notice any issues:
+   1. Close the app
+   2. Restore from backup (if you made one)
+   3. Or use the old exe version
+
+════════════════════════════════════════════════════════════════
+
+FILE SIZE COMPARISON
+────────────────────────────────────────────────────────────────
+
+Old version: ~3.8 MB
+New version: ~3.9 MB
+
+The small increase is due to the new picture handling code.
+App still remains very lightweight!
+
+════════════════════════════════════════════════════════════════
+
+NEED HELP?
+────────────────────────────────────────────────────────────────
+
+Check these files for more information:
+   • README.txt - Complete app guide
+   • CHANGELOG.txt - All new features
+   • TROUBLESHOOTING.txt - Fix common issues
+
+════════════════════════════════════════════════════════════════
+
+                       HAPPY UPDATING! 🎉
+                   Your Gym Management Just Got Better!
+
+════════════════════════════════════════════════════════════════
